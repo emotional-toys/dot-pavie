@@ -13,4 +13,4 @@
 - Status: minimal hardware demonstration under evaluation.
 - Purpose: explore touch and motion sensing, a small explainable state model, and visible responses such as LED and optional buzzer patterns.
 - Dot is not presented as an available product, certified system, therapeutic intervention, or substitute for human relationships, professional care, or clinical advice.
-- Public collaboration contact: [info@cartheur.com](mailto:info@cartheur.com).
+- Product inquiry and contact: [info@cartheur.com](mailto:info@cartheur.com).
